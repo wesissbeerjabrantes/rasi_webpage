@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Test page: do not index. Remove this when the site is final. -->
+<meta name="robots" content="noindex, nofollow">
+<title>RASI - Research Analytics &amp; Strategic Intelligence</title>
+<meta name="description" content="Analysis of scientific output and support for the research strategy of networks, regions and institutions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23123b4a'/%3E%3Cpath d='M8 23V15M16 23V9M24 23v-5' stroke='%23f2a541' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+:root { --ink:#123b4a; --text:#2b4650; --muted:#58707a; --line:#d3dde0; --bg:#f6f9f9; --accent:#f2a541; }
+* { box-sizing:border-box; margin:0; }
+html { scroll-behavior:smooth; }
+body { font:1.0625rem/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif; color:var(--text); background:var(--bg); }
+.wrap { max-width:68rem; margin:0 auto; padding:0 1.5rem; }
+h1,h2,h3 { color:var(--ink); line-height:1.15; text-wrap:balance; }
+a { color:inherit; }
+a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+.top { background:var(--ink); color:#fff; }
+nav { display:flex; flex-wrap:wrap; gap:.5rem 1.75rem; align-items:center; padding-block:1.25rem; }
+nav strong { font-size:1.35rem; letter-spacing:.06em; margin-right:auto; }
+nav a { text-decoration:none; padding:.25rem 0; }
+nav a:hover { text-decoration:underline; text-underline-offset:.3em; }
+.hero { display:grid; grid-template-columns:1.25fr 1fr; gap:3rem; align-items:center; padding-block:4.5rem 5.5rem; }
+.hero h1 { color:#fff; font-size:clamp(2.1rem,4.6vw,3.4rem); letter-spacing:-.02em; }
+.hero p { margin-top:1.25rem; max-width:34rem; color:#d6e4e8; font-size:1.15rem; }
+.hero svg { width:100%; height:auto; }
+section { padding-block:4.5rem; }
+section + section { border-top:1px solid var(--line); }
+h2 { font-size:clamp(1.6rem,3vw,2.2rem); letter-spacing:-.01em; }
+.lead { margin-top:.9rem; max-width:42rem; }
+dl { margin-top:2.25rem; }
+dl div { display:grid; grid-template-columns:18rem 1fr; gap:.4rem 2rem; padding-block:1.35rem; border-top:1px solid var(--line); }
+dt { font-weight:600; color:var(--ink); font-size:1.15rem; }
+dd { max-width:40rem; }
+.cols { display:grid; grid-template-columns:repeat(3,1fr); gap:2.5rem; margin-top:2.25rem; }
+.cols h3 { font-size:1.2rem; margin-bottom:.5rem; }
+footer { border-top:1px solid var(--line); padding-block:2rem; color:var(--muted); font-size:.95rem; }
+@media (max-width:48rem) {
+  .hero, .cols, dl div { grid-template-columns:1fr; }
+  .hero { padding-block:2.5rem 3.5rem; gap:2.5rem; }
+  section { padding-block:3rem; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <nav class="wrap" aria-label="Main">
+    <strong>RASI</strong>
+    <a href="#what-we-do">What we do</a>
+    <a href="#who-for">Who it is for</a>
+    <a href="#approach">Our approach</a>
+  </nav>
+  <div class="wrap hero">
+    <div>
+      <h1>Research Analytics &amp; Strategic Intelligence</h1>
+      <p>We turn scientific publication data into useful information for deciding the research strategy of networks, regions and institutions.</p>
+    </div>
+    <!-- Decorative drawing: publications linked to strategic objectives -->
+    <svg viewBox="0 0 400 270" aria-hidden="true" fill="none">
+      <g stroke="#6f97a4" stroke-width="1.5">
+        <path d="M60 40C190 40 210 75 340 75M60 88C190 88 210 75 340 75M60 136C190 136 210 75 340 75M60 136C190 136 210 195 340 195M60 184C190 184 210 195 340 195M60 232C190 232 210 195 340 195"/>
+      </g>
+      <path d="M60 88C190 88 210 195 340 195" stroke="#f2a541" stroke-width="3"/>
+      <g fill="#d6e4e8"><circle cx="60" cy="40" r="9"/><circle cx="60" cy="136" r="16"/><circle cx="60" cy="184" r="7"/><circle cx="60" cy="232" r="11"/><circle cx="340" cy="75" r="22"/></g>
+      <g fill="#f2a541"><circle cx="60" cy="88" r="13"/><circle cx="340" cy="195" r="28"/></g>
+    </svg>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="what-we-do">
+    <h2>What we do</h2>
+    <p class="lead">We develop digital solutions that bring together the scientific output of several institutions and relate it to the priorities of each region.</p>
+    <dl>
+      <div><dt>Scientific output</dt><dd>Publications, scientific areas and citations, for each institution and for the whole network, over time.</dd></div>
+      <div><dt>Collaboration and experts</dt><dd>Which institutions already publish together, and which researchers are active in each area.</dd></div>
+      <div><dt>Regional strategies</dt><dd>How research relates to the smart specialisation (RIS3) objectives of each region.</dd></div>
+      <div><dt>Funding</dt><dd>Open European research calls and the institutions with related work.</dd></div>
+    </dl>
+  </section>
+
+  <section id="who-for">
+    <h2>Who it is for</h2>
+    <div class="cols">
+      <div><h3>Consortia and alliances</h3><p>A shared view of the research of all members and of the areas where they complement each other.</p></div>
+      <div><h3>Regions</h3><p>What the institutions in the region contribute to the priorities of the regional strategy.</p></div>
+      <div><h3>Universities and research units</h3><p>The scientific profile of the institution and of its schools, units or groups.</p></div>
+    </div>
+  </section>
+
+  <section id="approach">
+    <h2>The figures are calculated, AI helps to interpret them</h2>
+    <p class="lead">Every indicator and chart is calculated directly from the publications. Artificial intelligence supports the writing and interpretation of the analyses, without estimating or changing any value.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">RASI - Research Analytics &amp; Strategic Intelligence. Test page, in preparation.</div></footer>
+</body>
+</html>
